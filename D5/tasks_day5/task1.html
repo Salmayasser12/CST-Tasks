@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task_2.1.1</title>
+</head>
+<body>
+    <input type="button" value="Open" onclick="openWin()">
+    <input type="button" value="Stop" onclick="stopMoving()">
+
+    <script>
+        var win;
+        var moveInterval;
+        function openWin(){
+            win = open('','','width=300, height=200, top=200,left=100')
+                        moveInterval = setInterval(moveStep, 100);
+
+
+        }
+        function moveStep() {
+           win.moveBy(20, 20);
+           win.focus();
+        }
+      
+        function stopMoving(){
+            clearInterval(moveInterval);
+        }
+    </script>
+</body>
+</html>

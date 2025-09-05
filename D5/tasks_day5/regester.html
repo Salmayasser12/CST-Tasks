@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 30px;
+        }
+        form {
+            margin-bottom: 30px;
+        }
+        span {
+            color: red;
+        }
+        img {
+            width: 150px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form id="regForm">
+        <input type="text" id="name" placeholder="Enter your name" required><br><br>
+        <input type="email" id="email" placeholder="Enter your email" required><br><br>
+        <input type="number" id="age" placeholder="Enter your age" required><br><br>
+        <input type="text" id="phone" placeholder="Enter your phone number" required><br><br>
+
+        Gender:
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label><br><br>
+
+    
+        <button type="button" onclick="submitbutton()">Submit</button>
+        <button type="button" onclick="resetbutton()">Reset</button>
+
+        <div id="result"></div>        
+    </form>
+   
+
+    <script>
+        function submitbutton() {
+            showInfo();
+            }
+        
+        function showInfo() {
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            var age = document.getElementById("age").value;
+            var phone = document.getElementById("phone").value;
+            var gender = document.querySelector('input[name="gender"]:checked').value;
+
+            var imagSrc = gender === "male" ? "1.jpg" : "2.jpg";
+      
+            //show data
+            document.getElementById("result").innerHTML = `
+                <img src="${imagSrc}" alt="Profile Image"><br>
+                <p><b>name:</b> <span>${name}</span></p>
+                <p><b>age:</b> <span>${age}</span></p>
+                <p><b>email:</b> <span>${email}</span></p>
+                <p><b>phone:</b> <span>${phone}</span></p>
+            `;
+        }
+        function resetbutton() {
+            document.getElementById("regForm").reset();
+            document.getElementById("result").innerHTML = "";
+        }
+
+      
+    </script>
+
+</body>
+</html>

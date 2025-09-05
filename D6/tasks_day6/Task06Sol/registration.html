@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+
+<body>
+
+    <p>Enter your name: <input type="text" id="username"></p>
+    <p>Enter your age: <input type="number" id="age"></p>
+
+    <p>Select your Gender:</p>
+    <input type="radio" name="gender" id="male" value="male">
+    <label for="male"><img src="./1.jpg" width="100"></label>
+    <input type="radio" name="gender" id="female" value="female">
+    <label for="female"><img src="./2.jpg" width="100"></label>
+
+    <p>Select your favorite color:
+        <select id="color">
+            <option>Red</option>
+            <option>Green</option>
+            <option>Blue</option>
+        </select>
+    </p>
+
+    <button onclick="register()">Register</button>
+
+
+    <script src="./registrationScript.js"></script>
+</body>
+
+</html>

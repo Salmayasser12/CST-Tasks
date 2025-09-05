@@ -1,0 +1,154 @@
+.right {
+     text-decoration-line: underline;
+     position: absolute;
+     top: 10px;
+     right: 20px;
+}
+body{
+    background-color: #ffd8d9;
+}
+.image-container1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.header-style{
+    text-align: center; 
+}
+.image-welcome{
+    text-align: center;
+}
+.next{
+     display: block;
+     text-align: right;
+}
+.image-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form1{
+    width: 700px;
+    padding: 20px;
+    margin-left: 600px;
+}
+.table{
+     border-collapse: collapse;
+     height: 90vh;
+      width: 30%;
+      margin: auto;
+      
+      text-align: center;
+}
+th{
+    text-align: left;
+    padding: 10px;
+    vertical-align: top;
+    border: 2px solid gray;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea{
+    width: 100%;
+    padding: 3px;
+    border: 1px solid;
+    box-sizing:border-box;
+}
+textarea{
+    resize: none;
+    height: 100px;
+}
+input[type="sumbit"],
+input[type="reset"]{
+    padding: 8px,16px;
+    margin: 5px;
+}
+h2{
+    text-align: center;
+    margin-top: 30px;
+}
+.login{
+    border: 3px solid gray;
+    width:700px;
+    margin-left: 400px;
+    padding: 20px;
+}
+.cap{
+    text-decoration: underline;
+    font-weight: 100px;
+    text-align: center;
+}
+.table{
+     border-collapse: collapse;
+     height: 90vh;
+      width: 30%;
+      margin: auto;
+      
+      text-align: center;
+}
+.regeister{
+    margin-right: 50px;
+}
+ textarea {
+      width: 90%;
+      height: 120px;
+      resize: none; /* Prevents resizing */
+      padding: 10px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+
+
+.login {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px 30px;
+    border: 3px solid #66b3ff;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login h2 {
+    margin-bottom: 20px;
+    color: darkred;
+    text-align: center;
+}
+
+.login label {
+    font-size: 14px;
+    color: black;
+}
+
+.login input[type="text"],
+.login input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.login input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.login input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #f2f2f2;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login input[type="submit"]:hover {
+    background-color: #ddd;
+}

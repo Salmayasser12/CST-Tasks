@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Task2.1.2</title>
+</head>
+<body>
+
+  <button onclick="openWin()">Show Message</button>
+
+  <script>
+     var child;
+    function openWin() {
+      child = window.open("", "", "width=300,height=200");
+
+      var message = "Hello, I am Salma Yasser...";
+      var i = 0;
+
+      child.document.write("<h3 id='msg'></h3>");
+
+
+var typing = setInterval(writeChar, 100);
+
+function writeChar() {
+
+  if (i < message.length) {
+    var msg1 = child.document.getElementById("msg");
+    msg1.innerHTML += message[i];
+    i++;
+  }
+  
+  else{
+
+    clearInterval(typing);
+    setTimeout(closeWin, 2000);
+    }
+
+}
+}
+
+function closeWin() {
+  child.close();
+}   
+  </script>
+
+</body>
+</html>

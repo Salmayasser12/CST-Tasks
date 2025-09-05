@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookies</title>
+</head>
+
+<body>
+
+    <input type="text" id="txt1" name="uname" placeholder="userName" /><br><br>
+    <input type="password" id="txt2" name="upass" placeholder="password" /> <br><br>
+    <input type="text" id="txt3" name="ucountry" placeholder="country" /><br><br>
+    <input type="text" id="txt4" name="uGPA" placeholder="GPA" /><br><br>
+
+    <input type="button" value="save" onclick="setCookie()" />
+    <input type="button" value="Delete Username Cookie" onclick="deleteCookie()" />
+
+ 
+    <br><br><br>
+
+
+
+     <input type="button" value="Show Username Cookie" onclick="getCooki()" />
+
+     <input type="button" value="Show All Cookies" onclick="showAllCookies()" />
+
+
+     <br><br><br>
+     <input type="button" value="Check Cookie Exists" onclick="checkCookieExists()" />
+
+
+
+
+     <script src="./cookiesLib.js"></script>
+    <script src="./script.js"></script>
+    
+    
+</body>
+
+</html>

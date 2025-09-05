@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome page</title>
+</head>
+<body>
+    <div id="profile"></div>
+
+     <script>
+    function getCookie(name) {
+      if (!name)
+       throw new Error("getCookie requires a name");
+      const cookies = document.cookie.split(';');
+      for (let i = 0; i < cookies.length; i++) {
+        let c = cookies[i].trim();
+        if (c.startsWith(name + "=")) {
+          return c.substring(name.length + 1);
+        }
+      }
+      return "";
+    }
+
+    function setCookie(name, value, days) {
+      if (!name || !value) throw new Error("setCookie requires name and value");
+      const d = new Date();
+      d.setTime(d.getTime() + (days*24*60*60*1000));
+      const expires = "expires=" + d.toUTCString();
+      document.cookie = name + "=" + value + ";" + expires + ";path=/";
+    }
+
+    function showProfile() {
+      try {
+        const name = getCookie("username");
+        const gender = getCookie("gender");
+        const color = getCookie("color");
+        let visits = parseInt(getCookie("visits") || "0");
+
+        if (!name || !gender || !color) {
+          document.body.innerHTML = "<h3>Error: Missing cookie data. Please register again.</h3>";
+          return;
+        }
+
+        visits += 1;
+        setCookie("visits", visits, 5);
+
+        const image = gender === "male" ? "./1.jpg" : "./2.jpg";
+
+        document.getElementById("profile").innerHTML = `
+          <img src="${image}" width="100"><br>
+          <span style="color:${color}; font-size: 20px;">
+            Welcome ${name}, you have visited this site ${visits} times :)
+          </span>
+        `;
+      } catch (err) {
+        alert("Error displaying profile: " + err.message);
+      }
+    }
+
+    showProfile();
+  </script>
+</body>
+</html>

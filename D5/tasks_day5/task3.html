@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task2.1.3</title>
+</head>
+<body>
+  <button onclick="openWin()">Open Window</button>
+
+
+
+
+
+  <script>
+    function openWin() {
+
+      var adWindow = window.open("", "", "width=300,height=200,scrollbars=yes");
+
+      adWindow.document.write("<h2>Hi ..</h2>");
+      adWindow.document.write("<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus possimus velit vero repudiandae laborum incidunt, eum quisquam dolor natus harum fuga enim illo maxime inventore eligendi officia expedita earum ratione?</p>");
+      adWindow.document.write("<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus possimus velit vero repudiandae laborum incidunt, eum quisquam dolor natus harum fuga enim illo maxime inventore eligendi officia expedita earum ratione?</p>");
+      adWindow.document.write("<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus possimus velit vero repudiandae laborum incidunt, eum quisquam dolor natus harum fuga enim illo maxime inventore eligendi officia expedita earum ratione?</p>");
+      adWindow.document.write("<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus possimus velit vero repudiandae laborum incidunt, eum quisquam dolor natus harum fuga enim illo maxime inventore eligendi officia expedita earum ratione?</p>");
+
+              function startAutoScroll() {
+              setInterval(function () {
+                adWindow.scrollBy(0, 50); // Scroll 50 every 3 seconds
+              }, 1000);
+            }
+            startAutoScroll();
+
+    }
+  </script>
+
+</body>
+</html>

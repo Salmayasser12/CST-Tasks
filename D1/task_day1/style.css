@@ -1,0 +1,27 @@
+/* لون الخلفية */
+body {
+  background-color: #ffd9dd; /* اللون الوردي من الصورة */
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* تنسيق جملة Welcome */
+.welcome {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: deeppink;
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* تصغير الصورة وتوسيطها */
+.center-img {
+  width: 200px;
+  height: auto;
+  cursor: pointer;
+}
